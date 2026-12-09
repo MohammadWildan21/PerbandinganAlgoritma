@@ -1,0 +1,8 @@
+{
+  "name": "DERANGEMENT LAB",
+  "description": "Explore. Visualize. Understand Algorithms. Interactive algorithm visualization platform for Secret Santa derangements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
